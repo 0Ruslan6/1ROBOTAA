@@ -1,0 +1,240 @@
+/* =====================
+   ЗМІННІ (ДИЗАЙН-СИСТЕМА)
+===================== */
+:root {
+  --color-primary: #1d4e89;
+  --color-accent: #ffb703;
+  --color-bg: #f7f9fc;
+  --color-surface: #ffffff;
+  --color-text: #1f2937;
+  --color-border: #d9e2ec;
+}
+
+/* =====================
+   БАЗА
+===================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+/* =====================
+   КОНТЕЙНЕР
+===================== */
+.container {
+  width: min(1100px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+/* =====================
+   HEADER + NAV (Flexbox #1)
+===================== */
+.site-header {
+  background: var(--color-primary);
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+}
+
+.nav-list a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+  transition: 0.3s;
+}
+
+.nav-list a:hover {
+  background: var(--color-accent);
+  color: black;
+  border-radius: 6px;
+}
+
+.nav-list .active {
+  font-weight: bold;
+  border-bottom: 2px solid var(--color-accent);
+}
+
+/* =====================
+   СЕКЦІЇ
+===================== */
+.section {
+  background: var(--color-surface);
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* =====================
+   ТЕКСТ
+===================== */
+h1 {
+  margin: 0;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+/* =====================
+   СПИСКИ
+===================== */
+ul {
+  padding-left: 20px;
+}
+
+/* =====================
+   ТАБЛИЦЯ
+===================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th,
+td {
+  border: 1px solid var(--color-border);
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background: var(--color-primary);
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background: #f1f5f9;
+}
+
+/* =====================
+   ФОРМА
+===================== */
+.form-group {
+  margin-bottom: 15px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(29, 78, 137, 0.15);
+}
+
+button {
+  padding: 12px 18px;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* =====================
+   FLEXBOX БЛОК (Flexbox #2)
+===================== */
+.two-column {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.text-block {
+  flex: 1;
+}
+
+.media-block {
+  flex: 1;
+}
+
+video {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.caption {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 5px;
+  color: gray;
+}
+
+/* =====================
+   FOOTER
+===================== */
+.site-footer {
+  background: var(--color-primary);
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+/* =====================
+   ДОДАТКОВІ СТАНИ ТА ПОКРАЩЕННЯ
+===================== */
+
+/* Active ефект */
+.nav-list a:active {
+  transform: scale(0.97);
+}
+
+/* Валідація форми */
+input:valid {
+  border-color: green;
+}
+
+input:invalid {
+  border-color: red;
+}
+
+/* Flexbox для форми */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Audio стилі */
+audio {
+  width: 100%;
+  margin-top: 10px;
+}
